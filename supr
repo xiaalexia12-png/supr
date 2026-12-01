@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    
+<img src="c:\Users\user\Pictures\fih.jpg" alt="Description" class="center-img">
+
+<style>
+  .center-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%; /* Must be less than 100% to see the centering */
+  }
+
+</style>
+</body>
+</html>
